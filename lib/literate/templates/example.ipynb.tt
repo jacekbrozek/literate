@@ -1,0 +1,53 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "0c717752",
+   "metadata": {},
+   "source": [
+    "# Welcome to Literate Ruby Notebook"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "1c8a4477",
+   "metadata": {},
+   "source": [
+    "This is an example showing that you can run Ruby code here."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "id": "65ded6c1",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Hello world!\n"
+     ]
+    }
+   ],
+   "source": [
+    "puts \"Hello world!\""
+   ]
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Ruby 3 (iruby kernel)",
+   "language": "ruby",
+   "name": "ruby3"
+  },
+  "language_info": {
+   "file_extension": ".rb",
+   "mimetype": "application/x-ruby",
+   "name": "ruby",
+   "version": "3.4.5"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
